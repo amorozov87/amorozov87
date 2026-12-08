@@ -18,4 +18,4 @@
 
 ### 📫 Как со мной связаться:
 - Email: amorozov_1987@mail.ru
-- Telegram: @alexmorozov1987 *(если есть, впиши, если нет — удали эту строчку)*
+- Telegram: @alexmorozov1987
