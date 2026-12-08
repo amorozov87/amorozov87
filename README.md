@@ -1,16 +1,21 @@
-## Hi there 👋
+# Привет! Я Александр Морозов 👋
 
-<!--
-**amorozov87/amorozov87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Аналитик данных с 12-летним опытом управления бизнесом. 
+Умею переводить бизнес-задачи в метрики и принимать решения на основе данных.
 
-Here are some ideas to get you started:
+### 🛠 Мой стек:
+- **Языки и базы данных:** SQL (JOIN, оконные функции), Python (Pandas, NumPy)
+- **BI и инструменты:** Excel (продвинутый), Power BI, Git
+- **Аналитика:** Продуктовые метрики (LTV, CAC, Retention, Churn Rate), EDA, A/B-тестирование
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📚 Образование и курсы:
+- Профессиональная переподготовка: «Аналитика. Python и SQL в анализе данных» (2025)
+- Skillbox: «Data Scientist с нуля до PRO» (в процессе)
+
+### 🚀 Мои проекты:
+*(Скоро здесь появятся ссылки на мои первые аналитические кейсы)*
+- [Название первого проекта] — краткое описание (добавим позже)
+
+### 📫 Как со мной связаться:
+- Email: amorozov_1987@mail.ru
+- Telegram: @твой_ник_в_телеграме *(если есть, впиши, если нет — удали эту строчку)*
